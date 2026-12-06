@@ -11,7 +11,7 @@ Nx = 128; % number of grid points in the x (row) direction
 Ny = 128; % number of grid points in the y (column) direction
 dx = 50e-6; % grid point spacing in the x direction [m]
 dy = 50e-6; % grid point spacing in the y direction [m]
-kgrid = makeGrid(Nx, dx, Ny, dy);
+kgrid = kWaveGrid(Nx, dx, Ny, dy);
 
 
 % medium (acoustic properties, environment)
